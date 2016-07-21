@@ -6,4 +6,4 @@
 
 ##EN:
 
-1 support the extension of the painting-brush,such as line thickness,color,transparecy,size; 2 support touch zoom and touch move of canvas; 3 support customization of canvas size,such as setting the aspect radio; 4 allow to undo and redo when drawing; 5 allow to export with pixel format; 6 allow to customize data format so that use for transmission and storage; 7 allow to play the step of painting,implement the function of play, such as pause,play, stop,fast forward,backward,self-setting speed of play;
+* support the extension of the painting-brush,such as line thickness,color,transparecy,size; * support touch zoom and touch move of canvas; 3 support customization of canvas size,such as setting the aspect radio; 4 allow to undo and redo when drawing; 5 allow to export with pixel format; 6 allow to customize data format so that use for transmission and storage; 7 allow to play the step of painting,implement the function of play, such as pause,play, stop,fast forward,backward,self-setting speed of play;
